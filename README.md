@@ -1,3 +1,7 @@
+> **📦 Moved: this project is now [SubTranslator](https://github.com/mcozcan/SubTranslatorAllPlatform)** — one repository for Windows, macOS and Linux, with more translation services (DeepL, DeepSeek, Ollama, OpenAI-compatible) and automatic updates. New releases are published there; please download the latest version from <https://github.com/mcozcan/SubTranslatorAllPlatform/releases/latest>. This repository is no longer updated.
+>
+> **📦 Taşındı:** Bu proje artık [SubTranslator](https://github.com/mcozcan/SubTranslatorAllPlatform) adıyla Windows, macOS ve Linux için tek depoda. Yeni sürümler orada yayınlanıyor: <https://github.com/mcozcan/SubTranslatorAllPlatform/releases/latest>. Bu depo artık güncellenmiyor.
+
 <p align="center">
   <img src="assets/icon_256.png" alt="Subtitle Translator for Mac" width="128">
 </p>
